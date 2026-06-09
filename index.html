@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <script defer src="./js/login.js"></script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2196f3">
+    <title>Memory Game | Login</title>
+</head>
+<body>
+    <audio id="bg-music" src="audio/UEFA Champions League Anthem (Full Version).mp3.mpeg" loop></audio>
+
+    <form class="login-form">
+        <div class="login__header">
+            <img src="./images/logochampionsfinal.png" alt="Champions Logo" class="login__logo">
+        </div>
+
+        <input type="text" placeholder="Name" class="login__input">
+        <button type="submit" class="login__button" disabled>Play</button>
+    </form>
+    
+    <script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./service-worker.js')
+        .then(() => console.log('Service Worker registrado com sucesso!'))
+        .catch(err => console.log('Erro no registro do Service Worker:', err));
+    }
+    </script>
+</body>
+</html>
